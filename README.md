@@ -1,4 +1,4 @@
-<a href="https://doi.org"><img src="https://shields.io" alt="DOI"></a>
+[![DOI](https://zenodo.org/badge/github/1515691296.svg)](https://doi.org/10.5281/zenodo.25731056)
 
 # FoxTrail — монорепозиторий
 
