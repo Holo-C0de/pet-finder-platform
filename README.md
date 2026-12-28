@@ -1,5 +1,4 @@
-[![DOI](https://zenodo.org)](https://doi.org)
-
+<a href="https://doi.org"><img src="https://shields.io" alt="DOI"></a>
 
 # FoxTrail — монорепозиторий
 
